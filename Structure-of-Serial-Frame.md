@@ -1,4 +1,3 @@
-# Structure of Serial Frame :
 This service is used to have a PC and other devices read and write the information and data in a PLC, and to have them control a PLC (RUN, STOP, PAUSE). In the system composing of a Master and a Slave, if station numbers are assigned, multi-drop communication is available.
 ## Request Frame (Master) : 
 The frame that an outside communication device requests to a computer link module
