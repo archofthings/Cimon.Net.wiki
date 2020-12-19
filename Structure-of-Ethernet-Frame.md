@@ -37,13 +37,13 @@ In Master, 1-byte command as the following table can be used and the format of �
 
 |Cmd Code|Function|Remarks|
 | --- | --- | --- |
-|52h| Word Block Read| Reads data by the word.|
-|57h| Word Block Write| Writes data by the word.|
-|72h| Bit Block Read| Reads data by the bit.|
-|77h| Bit Block Write| Writes data by the bit.|
+|0x52| Word Block Read| Reads data by the word.|
+|0x57| Word Block Write| Writes data by the word.|
+|0x72| Bit Block Read| Reads data by the bit.|
+|0x77| Bit Block Write| Writes data by the bit.|
 
 ### Res.
-Reserved. (1 Byte, 00h) – Reserved device
+Reserved. (1 Byte, 0x00) – Reserved device
 ### Length
 This is the 2-byte value indicating the size of ‘Data’ field. (Hexadecimal Figure)
 ### Check-Sum
@@ -69,12 +69,12 @@ format of ‘Data’ field is selected according to each command.
 
 |Cmd Code|Function|Remarks|
 | --- | --- | --- |
-|52h|Word Block Data||
-|72h|Bit Block Data||
-|41h|ACK Response||
+|0x52|Word Block Data||
+|0x72|Bit Block Data||
+|0x41|ACK Response||
 
 ### Res.
-Reserved. (1 Byte, 00h) – Reserved Device
+Reserved. (1 Byte, 0x00) – Reserved Device
 ### Length
 This is the 2-byte value indicating the size of ‘Data’ field. (Hexadecimal Figure)
 ### Check-Sum
